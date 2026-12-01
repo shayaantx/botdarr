@@ -85,6 +85,8 @@ See https://github.com/shayaantx/botdarr/wiki/Install-Telegram-Bot
 
 See https://github.com/shayaantx/botdarr/wiki/Install-Matrix-Bot
 
+**Note:** the matrix bot only works in unencrypted rooms (end-to-end encryption is not supported, so the bot can't read messages in encrypted rooms)
+
 ## Jar installation/Configuration
 
 1. Get latest copy of botdarr botdarr-release.jar
