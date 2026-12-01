@@ -26,8 +26,8 @@ public class LidarrCommands {
       });
       add(new BaseCommand(
               "music artist id add",
-              "Adds an artist using lidarr artist id and artist name (i.e., music artist id add F894MN4-F84J4 Beastie Girls).",
-              Arrays.asList("lidar-artist-id", "artist-name")) {
+              "Adds an artist using artist name and lidarr artist id (i.e., music artist id add Beastie Girls F894MN4-F84J4).",
+              Arrays.asList("artist-name", "lidarr-artist-id")) {
         @Override
         public List<CommandResponse> execute(String command) {
           int lastSpace = command.lastIndexOf(" ");
